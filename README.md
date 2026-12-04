@@ -4,7 +4,7 @@ A fast RAW photo viewer and culler for Mac. Opens RAW files from almost every ca
 
 ## Watch the 1-minute tour
 
-https://github.com/user-attachments/assets/75721763-c544-483c-ac68-4cf9dfecf733
+https://github.com/user-attachments/assets/52b726e2-b84c-4491-9e22-8b0fc1a8155f
 
 ## Download
 
