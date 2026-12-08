@@ -34,6 +34,8 @@ You don't need to come back here. When there's a new version, a card pops up in 
 
 RRaw Viewer collects nothing: no accounts, no analytics, no tracking. It only goes online to look for updates on this page, and that check sends nothing about you, your Mac or your photos. GitHub, which hosts this page and the downloads, sees those requests like any web visit ([GitHub's privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)).
 
+Read the full **[privacy policy](PRIVACY.md)**. It is also in the app under **Help ▸ Privacy Policy**.
+
 ## Terms
 
 RRaw Viewer is free and provided "as is", without any warranty. To the extent the law allows, Tungl Media isn't liable for lost files or other damage from using it. Keep your memory cards, or a backup, until your photos are safely in your archive.
